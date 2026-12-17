@@ -1,0 +1,3 @@
+timestamp,operating_hours,fps_temp,fps_v,icm_rh,icm_pc14,predicted_oh_od,relative_degradation_percent
+2026-12-15T12:48:12.372045+00:00,50.0,37.0,87.0,8.5,22.0,30.159,83.6
+2026-12-15T12:56:21.060886+00:00,100.0,39.0,90.0,9.0,25.0,30.065,82.96
